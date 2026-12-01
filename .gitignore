@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+*.log
+vulnerable_app/uploads/*.tmp
+remediated_app/uploads/*.tmp

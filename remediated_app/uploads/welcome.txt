@@ -1,0 +1,2 @@
+Welcome to TaskVault!
+This is a sample public attachment inside the uploads directory.
